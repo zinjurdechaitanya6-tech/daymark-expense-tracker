@@ -17,23 +17,43 @@ Daymark helps individuals track income, expenses, budgets, and recurring commitm
 
 ## Screenshots
 
-Application screenshots and repository view are stored in [images/](images/):
+Application screenshots and repository view are stored in [images/](images/).
 
-### Application Output
+### 1. Overview Dashboard
 
-![Application Screenshot 1](images/Output/Screenshot%201%20PR%202.png)
+Displays total balance, monthly income, monthly spending, remaining budget, the Cashflow area chart, Spending breakdown donut, and recent transactions.
 
-![Application Screenshot 2](images/Output/Screenshot%202%20PR%202.png)
+![Overview Dashboard](images/Output/Screenshot%201%20PR%202.png)
 
-![Application Screenshot 3](images/Output/Screenshot%203%20PR%202.png)
+### 2. Transactions Management
 
-![Application Screenshot 4](images/Output/Screenshot%204%20PR%202.png)
+Provides transaction search, category filtering, CSV import, receipt scanning, and paginated transaction history.
 
-![Application Screenshot 5](images/Output/Screenshot%205%20PR%202.png)
+![Transactions Management](images/Output/Screenshot%202%20PR%202.png)
 
-### Repository Preview
+### 3. Budgets Tracking
 
-![GitHub Repository Screenshot](images/Github/Github%20Screenshot.png)
+Tracks the total monthly budget alongside per-category budget limits, spent amounts, and remaining balances.
+
+![Budgets Tracking](images/Output/Screenshot%203%20PR%202.png)
+
+### 4. Recurring Expenses
+
+Shows the estimated monthly equivalent of active recurring commitments, the next upcoming charge, and individual recurring rules.
+
+![Recurring Expenses](images/Output/Screenshot%204%20PR%202.png)
+
+### 5. Insights and Currency Rates
+
+Summarizes monthly leftover amount, top spending category, spending rhythm over time, and exchange rates relative to the user's base currency.
+
+![Insights and Currency Rates](images/Output/Screenshot%205%20PR%202.png)
+
+### 6. GitHub Repository View
+
+Shows the published repository structure and project overview on GitHub.
+
+![GitHub Repository View](images/Github/Github%20Screenshot.png)
 
 ## Architecture Overview
 
