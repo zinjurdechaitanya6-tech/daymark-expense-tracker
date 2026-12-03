@@ -17,13 +17,23 @@ Daymark helps individuals track income, expenses, budgets, and recurring commitm
 
 ## Screenshots
 
-Place application screenshots inside the [images/](images/) directory using the filenames below to render them directly in this README:
+Application screenshots and repository view are stored in [images/](images/):
 
-- Dashboard Overview: `images/dashboard-overview.png`
-- Transactions and CSV Import: `images/transactions-import.png`
-- Budgets and Insights: `images/budgets-insights.png`
+### Application Output
 
-![Dashboard Overview](images/dashboard-overview.png)
+![Application Screenshot 1](images/Output/Screenshot%201%20PR%202.png)
+
+![Application Screenshot 2](images/Output/Screenshot%202%20PR%202.png)
+
+![Application Screenshot 3](images/Output/Screenshot%203%20PR%202.png)
+
+![Application Screenshot 4](images/Output/Screenshot%204%20PR%202.png)
+
+![Application Screenshot 5](images/Output/Screenshot%205%20PR%202.png)
+
+### Repository Preview
+
+![GitHub Repository Screenshot](images/Github/Github%20Screenshot.png)
 
 ## Architecture Overview
 
