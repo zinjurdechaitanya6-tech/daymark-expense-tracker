@@ -1,0 +1,14 @@
+{
+  "name": "daymark-expense-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/api", "apps/web"],
+  "scripts": {
+    "dev": "concurrently -k -n api,web,worker -c green,cyan,yellow \"npm run dev -w @daymark/api\" \"npm run dev -w @daymark/web\" \"npm run dev:worker -w @daymark/api\"",
+    "build": "npm run build -w @daymark/web",
+    "test": "npm run test -w @daymark/web && npm run test -w @daymark/api",
+    "db:generate": "npm run db:generate -w @daymark/api",
+    "db:migrate": "npm run db:migrate -w @daymark/api"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}

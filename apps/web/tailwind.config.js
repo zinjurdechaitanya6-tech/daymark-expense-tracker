@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { ink: '#25352c', forest: '#28573f', canvas: '#f6f7f3', line: '#e9ece6', muted: '#858d84' }, fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'], mono: ['DM Mono', 'monospace'] }, boxShadow: { card: '0 2px 12px rgba(35,53,42,.035)' } } }, plugins: [] };
